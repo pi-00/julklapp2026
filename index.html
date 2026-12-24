@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>God Jul! 🎄</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio src="music.mp3" autoplay loop hidden></audio>
+  <div class="aurora"><i></i><i></i><i></i></div>
+  <canvas id="bg"></canvas>
+  <div class="sleigh">🎅🛷</div>
+  <div class="trees"><span>🌲</span><span>🎄</span><span>🌲</span><span>🌲</span><span>🎄</span><span>🌲</span><span>🌲</span></div>
+  <div class="hills"></div>
+
+  <div id="intro" class="intro">
+    <div class="intro-gift" id="introGift">🎁</div>
+    <h1>Du har fått något...</h1>
+    <p>Tryck för att öppna</p>
+  </div>
+
+  <button id="mute" class="mute" title="Ljud">🔊</button>
+
+  <header class="hero">
+    <div class="lights" id="lights"></div>
+    <h1 id="title" class="glow"></h1>
+    <p id="heroText">Jag har gömt fem julklappar åt dig. Klara ett unikt minigame per present för att öppna dem.</p>
+  </header>
+
+  <main id="gifts" class="gifts"></main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-box">
+      <div class="hud">
+        <span id="hudTitle">Spel</span>
+        <span id="hudInfo" class="hud-info"></span>
+        <button id="closeBtn" class="x">✕</button>
+      </div>
+      <div class="stagewrap">
+        <div id="stage" class="stage"></div>
+        <div id="overlay" class="overlay">
+          <div id="ovIcon" class="ov-icon">🎮</div>
+          <h2 id="ovTitle">Spel</h2>
+          <p id="ovDesc"></p>
+          <button id="startBtn" class="btn">Starta</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="cine" class="cine hidden">
+    <canvas id="warp"></canvas>
+    <div id="cineBox" class="cinebox"></div>
+    <div id="flash"></div>
+  </div>
+
+  <div id="reveal" class="modal hidden">
+    <div class="modal-box reveal-box">
+      <div class="rays"></div>
+      <img id="revealCover" alt="" class="cover">
+      <h2 id="revealTitle"></h2>
+      <p>Din present är upplåst! Här är nyckeln:</p>
+      <code id="revealKey"></code>
+      <div class="row">
+        <button id="copyBtn" class="btn">Kopiera</button>
+        <a id="redeemLink" class="btn alt" target="_blank" rel="noopener">Lös in</a>
+        <button id="revealClose" class="btn ghost">Stäng</button>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="confetti"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
